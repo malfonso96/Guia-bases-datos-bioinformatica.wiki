@@ -33,6 +33,7 @@ Biological database are organized **repositories** that store specific types of 
 * **GFF (General Feature Format)**: Used to describe genomic features such as genes, exons, and regulatory regions.
 
 **Database search key**
+
 When exploring batabases, it is useful to learn basic search strategies:
 *Using keywords and accession numbers.
 *Searching by gene, protein, or organism.
@@ -40,6 +41,7 @@ When exploring batabases, it is useful to learn basic search strategies:
 *Interpreting annotations and metadata.
 
 **Recommended Learning Plataforms**
+
 The following resources provide free educational materials and training:
 
 🔗 https://www.ncbi.nlm.nih.gov/guide/train
